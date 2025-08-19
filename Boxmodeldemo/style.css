@@ -1,0 +1,39 @@
+/* Style the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 20px;
+}
+
+/* Headings */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: black;
+}
+
+/* Container box */
+.container {
+    background-color: white;
+    border: 2px solid black;   /* Border */
+    padding: 20px;             /* Inside spacing */
+    margin: 20px 0;            /* Outside spacing */
+}
+
+/* Button */
+.btn {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;        /* Inside spacing */
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;          /* Outside spacing */
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: navy;
+}
